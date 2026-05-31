@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpeedStore | SpeedAcademy</title>
+
+    <link rel="stylesheet" href="../../css/dashboard/speedstore.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+
+                <h2>SpeedAcademy</h2>
+
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="./dashboard.html" class="menu-item">
+                    Dashboard
+                </a>
+
+                <a href="./treinos.html" class="menu-item">
+                    Treinos
+                </a>
+
+                <a href="./agendamentos.html" class="menu-item">
+                    Agendamentos
+                </a>
+
+                <a href="./modalidades.html" class="menu-item">
+                    Modalidades
+                </a>
+
+                <a href="./planos.html" class="menu-item">
+                    Planos
+                </a>
+
+                <a href="./speedstore.html" class="menu-item active">
+                    SpeedStore
+                </a>
+
+                <a href="./pedidos.html" class="menu-item">
+                    Pedidos
+                </a>
+
+                <a href="./perfil.html" class="menu-item">
+                    Perfil
+                </a>
+
+                <a href="./configuracoes.html" class="menu-item">
+                    Configurações
+                </a>
+
+            </nav>
+
+            <button class="logout-button" id="logoutButton">
+
+                Sair
+
+            </button>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+
+        <main class="dashboard-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <input type="text" placeholder="Buscar produtos..." class="search-input">
+
+                <div class="topbar-user">
+                    <span>Usuário</span>
+                </div>
+
+            </header>
+
+            <!-- HEADER -->
+
+            <section class="page-header">
+
+                <h1>Speed Store</h1>
+
+                <p>
+                    Produtos oficiais da SpeedAcademy para
+                    potencializar seus treinos e sua performance.
+                </p>
+
+            </section>
+
+            <!-- LOJA -->
+
+            <section class="store-layout">
+
+                <!-- ÁREA ESQUERDA -->
+
+                <div class="store-content">
+
+                    <!-- PRODUTOS -->
+
+                    <div class="produtos-grid">
+
+                        <!-- WHEY -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/whey_png-removebg-preview.png" alt="Whey Protein">
+
+                            <h3>Whey Protein</h3>
+
+                            <span>900g</span>
+
+                            <strong>R$ 129,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Whey Protein" data-preco="129.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- PASTA -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/pasta_de_amedoim_png-removebg-preview.png"
+                                alt="Pasta de Amendoim">
+
+                            <h3>Pasta de Amendoim</h3>
+
+                            <span>500g</span>
+
+                            <strong>R$ 39,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Pasta de Amendoim" data-preco="39.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- CREATINA -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/creatina_png-removebg-preview.png" alt="Creatina">
+
+                            <h3>Creatina</h3>
+
+                            <span>300g</span>
+
+                            <strong>R$ 79,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Creatina" data-preco="79.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- CAMISETA -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/camiseta_png-removebg-preview.png" alt="Camiseta">
+
+                            <h3>Camiseta Dry Fit</h3>
+
+                            <span>Unissex</span>
+
+                            <strong>R$ 79,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Camiseta Dry Fit" data-preco="79.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- PRE TREINO -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/pré_treino_png-removebg-preview.png" alt="Pré-Treino">
+
+                            <h3>Pré-Treino</h3>
+
+                            <span>300g</span>
+
+                            <strong>R$ 99,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Pré-Treino" data-preco="99.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- BARRINHA -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/barrinha_de_nutrição_png-removebg-preview.png"
+                                alt="Protein Bar">
+
+                            <h3>Protein Bar</h3>
+
+                            <span>Chocolate</span>
+
+                            <strong>R$ 9,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Protein Bar" data-preco="9.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- LUVA -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/luva_de_treino_png-removebg-preview.png" alt="Luva">
+
+                            <h3>Luva de Treino</h3>
+
+                            <span>Tamanho M</span>
+
+                            <strong>R$ 59,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Luva de Treino" data-preco="59.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                        <!-- SHAKER -->
+
+                        <div class="produto-card">
+
+                            <img src="../../assets/speedStore/shaker_premium_png-removebg-preview.png" alt="Shaker">
+
+                            <h3>Shaker Premium</h3>
+
+                            <span>700ml</span>
+
+                            <strong>R$ 49,90</strong>
+
+                            <button class="adicionar-btn" data-produto="Shaker Premium" data-preco="49.90">
+                                Adicionar ao carrinho
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SIDEBAR DA LOJA -->
+
+                <aside class="store-sidebar">
+
+                    <!-- CARRINHO -->
+
+                    <div class="carrinho">
+
+                        <h2>Meu carrinho</h2>
+
+                        <div id="listaCarrinho">
+
+                            <p>
+                                Nenhum produto adicionado.
+                            </p>
+
+                        </div>
+
+                        <div class="resumo-compra">
+
+                            <div>
+                                <span>Subtotal</span>
+                                <span id="subtotal">
+                                    R$ 0,00
+                                </span>
+                            </div>
+
+                            <div>
+                                <span>Frete</span>
+                                <span id="frete">
+                                    Grátis
+                                </span>
+                            </div>
+
+                            <div class="total">
+
+                                <strong>Total</strong>
+
+                                <strong id="valorTotal">
+                                    R$ 0,00
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                        <button id="finalizarCompra" class="finalizar-btn">
+                            Finalizar compra
+                        </button>
+
+                    </div>
+
+                    <!-- BENEFÍCIOS -->
+
+                    <div class="store-benefits">
+
+                        <h3>Produto oficial</h3>
+
+                        <p>
+                            Todos os produtos são oficiais da
+                            SpeedAcademy.
+                        </p>
+
+                        <h3>Qualidade garantida</h3>
+
+                        <p>
+                            Produtos selecionados para melhor
+                            desempenho.
+                        </p>
+
+                        <h3>Troca fácil</h3>
+
+                        <p>
+                            Você tem até 7 dias para solicitar
+                            troca após o recebimento.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- MODAL -->
+
+    <div id="modalConfirmacao">
+
+        <div class="modal-confirmacao">
+
+            <h2>
+                Confirmar Compra
+            </h2>
+
+            <p id="textoConfirmacaoCompra">
+            </p>
+
+            <div class="modal-confirmacao-acoes">
+
+                <button id="cancelarCompra" class="btn-cancelar">
+
+                    Cancelar
+
+                </button>
+
+                <button id="confirmarCompra" class="btn-confirmar">
+
+                    Confirmar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="modal-overlay" id="modalSucesso">
+
+        <div class="modal">
+
+            <h2>
+                Pedido enviado!
+            </h2>
+
+            <p>
+                Seu pedido foi enviado para a área
+                de Pedidos com sucesso.
+
+                Acompanhe o status da compra por lá.
+            </p>
+
+            <button id="fecharModal">
+
+                Fechar
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="../../js/dashboard/speedstore.js"></script>
+
+</body>
+
+</html>

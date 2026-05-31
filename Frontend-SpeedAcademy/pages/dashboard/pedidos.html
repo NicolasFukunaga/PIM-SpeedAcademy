@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | SpeedAcademy</title>
+
+    <link rel="stylesheet" href="../../css/global.css">
+
+    <link rel="stylesheet" href="../../css/dashboard/pedidos.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+
+                <h2>SpeedAcademy</h2>
+
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="./dashboard.html" class="menu-item">
+                    Dashboard
+                </a>
+
+                <a href="./treinos.html" class="menu-item">
+                    Treinos
+                </a>
+
+                <a href="./agendamentos.html" class="menu-item">
+                    Agendamentos
+                </a>
+
+                <a href="./modalidades.html" class="menu-item">
+                    Modalidades
+                </a>
+
+                <a href="./planos.html" class="menu-item">
+                    Planos
+                </a>
+
+                <a href="./speedStore.html" class="menu-item">
+                    SpeedStore
+                </a>
+
+                <a href="./pedidos.html" class="menu-item active">
+                    Pedidos
+                </a>
+
+                <a href="./perfil.html" class="menu-item">
+                    Perfil
+                </a>
+
+                <a href="./configuracoes.html" class="menu-item">
+                    Configurações
+                </a>
+
+            </nav>
+
+            <button id="logoutButton" class="logout-button">
+                Sair
+            </button>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+
+        <main class="dashboard-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <input type="text" placeholder="Buscar pedido..." class="search-input">
+
+                <div class="topbar-user">
+
+                    <span>Usuário</span>
+
+                </div>
+
+            </header>
+
+            <!-- HEADER -->
+
+            <section class="page-header">
+
+                <h1>Meus Pedidos</h1>
+
+                <p>
+                    Acompanhe o histórico e o status
+                    de todas as suas compras realizadas
+                    na SpeedStore.
+                </p>
+
+            </section>
+
+            <!-- LAYOUT PRINCIPAL -->
+
+            <section class="pedidos-layout">
+
+                <!-- GRID DE PEDIDOS -->
+
+                <div id="listaPedidos" class="pedidos-grid">
+
+                </div>
+
+                <!-- PAINEL LATERAL -->
+
+                <aside class="pedidos-sidebar">
+
+                    <div class="status-card">
+
+                        <h2>Status dos Pedidos</h2>
+
+                        <div class="status-item">
+
+                            <span class="status-dot processando"></span>
+
+                            <div>
+
+                                <strong>Processando</strong>
+
+                                <p>Pedido recebido pela loja.</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="status-item">
+
+                            <span class="status-dot enviado"></span>
+
+                            <div>
+
+                                <strong>Enviado</strong>
+
+                                <p>Pedido saiu para transporte.</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="status-item">
+
+                            <span class="status-dot entregue"></span>
+
+                            <div>
+
+                                <strong>Entregue</strong>
+
+                                <p>Pedido recebido pelo cliente.</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="resumo-card">
+
+                        <h2>Resumo</h2>
+
+                        <p>
+                            Total de pedidos:
+                            <span id="totalPedidos">0</span>
+                        </p>
+
+                        <p>
+                            Em processamento:
+                            <span id="totalProcessando">0</span>
+                        </p>
+
+                        <p>
+                            Enviados:
+                            <span id="totalEnviados">0</span>
+                        </p>
+
+                        <p>
+                            Entregues:
+                            <span id="totalEntregues">0</span>
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- MODAL DETALHES -->
+
+    <div id="modalDetalhes" class="modal-overlay">
+
+        <div class="modal-content">
+
+            <h2>Detalhes do Pedido</h2>
+
+            <div id="modalDetalhesConteudo"></div>
+
+            <button id="fecharModalDetalhes" class="modal-btn">
+                Fechar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="../../js/dashboard/pedidos.js"></script>
+
+</body>
+
+</html>

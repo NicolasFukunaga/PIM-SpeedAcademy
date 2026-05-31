@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Configurações | SpeedAcademy</title>
+
+    <link rel="stylesheet" href="../../css/global.css">
+
+    <link rel="stylesheet" href="../../css/dashboard/configuracoes.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+
+                <h2>SpeedAcademy</h2>
+
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="./dashboard.html" class="menu-item">
+                    Dashboard
+                </a>
+
+                <a href="./treinos.html" class="menu-item">
+                    Treinos
+                </a>
+
+                <a href="./agendamentos.html" class="menu-item">
+                    Agendamentos
+                </a>
+
+                <a href="./modalidades.html" class="menu-item">
+                    Modalidades
+                </a>
+
+                <a href="./planos.html" class="menu-item">
+                    Planos
+                </a>
+
+                <a href="./speedStore.html" class="menu-item">
+                    SpeedStore
+                </a>
+
+                <a href="./pedidos.html" class="menu-item">
+                    Pedidos
+                </a>
+
+                <a href="./perfil.html" class="menu-item">
+                    Perfil
+                </a>
+
+                <a href="./configuracoes.html" class="menu-item active">
+                    Configurações
+                </a>
+
+            </nav>
+
+            <button class="logout-button" id="logoutButton">
+                Sair
+            </button>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+
+        <main class="dashboard-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <input type="text" placeholder="Buscar configuração..." class="search-input">
+
+                <div class="topbar-user">
+
+                    <span>Usuário</span>
+
+                </div>
+
+            </header>
+
+            <!-- HEADER -->
+
+            <section class="page-header">
+
+                <h1>Configurações</h1>
+
+                <p>
+                    Gerencie a segurança,
+                    notificações e opções da sua conta.
+                </p>
+
+            </section>
+
+            <!-- GRID -->
+
+            <section class="config-grid">
+
+                <!-- SEGURANÇA -->
+
+                <div class="config-card">
+
+                    <h2>Segurança</h2>
+
+                    <p>
+                        Altere sua senha para manter sua conta protegida.
+                    </p>
+
+                    <button id="btnAlterarSenha" class="primary-button">
+
+                        Alterar Senha
+
+                    </button>
+
+                </div>
+
+                <!-- NOTIFICAÇÕES -->
+
+                <div class="config-card">
+
+                    <h2>Notificações</h2>
+
+                    <div class="checkbox-group">
+
+                        <label>
+
+                            <input type="checkbox" id="notAcademia" checked>
+
+                            Receber notificações da academia
+
+                        </label>
+
+                        <label>
+
+                            <input type="checkbox" id="notPromocoes" checked>
+
+                            Receber promoções da SpeedStore
+
+                        </label>
+
+                        <label>
+
+                            <input type="checkbox" id="notTreinos" checked>
+
+                            Receber lembretes de treino
+
+                        </label>
+
+                    </div>
+
+                    <button id="btnSalvarNotificacoes" class="primary-button">
+
+                        Salvar Preferências
+
+                    </button>
+
+                </div>
+
+                <!-- DADOS DA CONTA -->
+
+                <div class="config-card">
+
+                    <h2>Dados da Conta</h2>
+
+                    <div class="info-item">
+
+                        <span>Plano Atual</span>
+
+                        <strong id="planoAtual">
+                            Carregando...
+                        </strong>
+
+                    </div>
+
+                    <div class="info-item">
+
+                        <span>Status</span>
+
+                        <strong>
+                            Ativo
+                        </strong>
+
+                    </div>
+
+                    <div class="info-item">
+
+                        <span>Membro desde</span>
+
+                        <strong>
+                            2026
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                <!-- SESSÃO -->
+
+                <div class="config-card">
+
+                    <h2>Sessão</h2>
+
+                    <p>
+                        Encerre todas as sessões
+                        ativas da sua conta.
+                    </p>
+
+                    <button id="btnEncerrarSessoes" class="danger-button">
+
+                        Encerrar Sessões
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- MODAL ALTERAR SENHA -->
+
+    <div class="modal-overlay" id="modalSenha">
+
+        <div class="modal-content sucess">
+
+            <h2>Alterar Senha</h2>
+
+            <input type="password" id="senhaAtual" placeholder="Senha Atual">
+
+            <input type="password" id="novaSenha" placeholder="Nova Senha">
+
+            <input type="password" id="confirmarSenha" placeholder="Confirmar Nova Senha">
+
+            <p class="modal-warning">
+
+                A nova senha não pode ser igual à senha atual.
+
+            </p>
+
+            <div class="modal-actions">
+
+                <button id="cancelarSenha" class="secondary-button">
+
+                    Cancelar
+
+                </button>
+
+                <button id="confirmarSenhaBtn" class="primary-button">
+
+                    Confirmar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MODAL SUCESSO -->
+
+    <div class="modal-overlay" id="modalSucesso">
+
+        <div class="modal-content success">
+
+            <div class="success-icon">
+                ✔
+            </div>
+
+            <h2 id="tituloSucesso">
+                Operação realizada com sucesso!
+            </h2>
+
+            <p id="textoSucesso">
+                Alteração concluída.
+            </p>
+
+            <div class="success-footer">
+
+                <button id="fecharSucesso" class="primary-button">
+
+                    Fechar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MODAL LOGOUT -->
+
+    <div class="modal-overlay" id="modalLogout">
+
+        <div class="modal-content">
+
+            <h2>Encerrar Sessões</h2>
+
+            <p>
+                Deseja realmente encerrar
+                todas as sessões da conta?
+            </p>
+
+            <div class="modal-actions">
+
+                <button id="cancelarLogout" class="secondary-button">
+
+                    Cancelar
+
+                </button>
+
+                <button id="confirmarLogout" class="danger-button">
+
+                    Confirmar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../../js/dashboard/configuracoes.js"></script>
+
+</body>
+
+</html>

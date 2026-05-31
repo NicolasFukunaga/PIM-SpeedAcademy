@@ -1,0 +1,434 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050816;
+    color: #FFFFFF;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ================================= */
+/* SIDEBAR */
+/* ================================= */
+
+.sidebar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 280px;
+    height: 100vh;
+
+    background: #060B1F;
+
+    border-right: 1px solid rgba(255, 255, 255, .05);
+
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar-logo h2 {
+    font-size: 28px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-item {
+
+    text-decoration: none;
+    color: #C7D2FE;
+
+    padding: 14px 18px;
+
+    border-radius: 14px;
+
+    transition: .3s;
+}
+
+.menu-item:hover {
+    background: rgba(59, 130, 246, .15);
+}
+
+.menu-item.active {
+
+    background: linear-gradient(135deg,
+            #2563EB,
+            #38BDF8);
+
+    color: white;
+}
+
+.logout-button {
+
+    border: none;
+    background: transparent;
+
+    color: #F87171;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    font-size: 16px;
+}
+
+/* ================================= */
+/* CONTEÚDO */
+/* ================================= */
+
+.dashboard-content {
+
+    flex: 1;
+
+    margin-left: 280px;
+
+    padding: 30px;
+}
+
+/* ================================= */
+/* TOPBAR */
+/* ================================= */
+
+.topbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+.search-input {
+
+    width: 380px;
+
+    padding: 14px 18px;
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    background: #0B1120;
+
+    color: white;
+}
+
+.search-input::placeholder {
+    color: #64748B;
+}
+
+.topbar-user {
+
+    background: #0B1120;
+
+    padding: 14px 20px;
+
+    border-radius: 14px;
+}
+
+/* ================================= */
+/* HEADER */
+/* ================================= */
+
+.page-header {
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+
+    font-size: 56px;
+
+    margin-bottom: 12px;
+}
+
+.page-header p {
+
+    color: #94A3B8;
+
+    font-size: 18px;
+}
+
+/* ================================= */
+/* PLANO ATUAL */
+/* ================================= */
+
+.plano-atual {
+    margin-bottom: 50px;
+}
+
+.plano-atual h2 {
+
+    margin-bottom: 20px;
+
+    font-size: 32px;
+}
+
+.plano-atual-card {
+
+    background: #0B1120;
+
+    border: 1px solid rgba(255, 255, 255, .05);
+
+    border-radius: 22px;
+
+    padding: 28px;
+}
+
+.plano-atual-card h3 {
+
+    color: #38BDF8;
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+}
+
+.plano-atual-card p {
+
+    color: #94A3B8;
+
+    line-height: 1.8;
+}
+
+/* ================================= */
+/* LISTA DE PLANOS */
+/* ================================= */
+
+.planos-lista {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+
+    margin-bottom: 60px;
+}
+
+/* ================================= */
+/* CARD */
+/* ================================= */
+
+.plano-card {
+
+    background: #0B1120;
+
+    border: 1px solid rgba(255, 255, 255, .05);
+
+    border-radius: 22px;
+
+    padding: 35px;
+
+    transition: .3s;
+}
+
+.plano-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(56, 189, 248, .25);
+}
+
+.plano-card h2 {
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+.preco {
+
+    display: block;
+
+    color: #38BDF8;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.plano-card p {
+
+    color: #CBD5E1;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+.plano-card ul {
+
+    margin-left: 20px;
+
+    margin-bottom: 30px;
+}
+
+.plano-card li {
+
+    color: #94A3B8;
+
+    margin-bottom: 10px;
+}
+
+/* ================================= */
+/* PREMIUM */
+/* ================================= */
+
+.destaque {
+
+    border: 1px solid rgba(56, 189, 248, .25);
+
+    box-shadow:
+        0 0 25px rgba(56, 189, 248, .08);
+}
+
+/* ================================= */
+/* BOTÃO */
+/* ================================= */
+
+.plano-btn {
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 14px 24px;
+
+    cursor: pointer;
+
+    color: white;
+
+    font-weight: 600;
+
+    background:
+        linear-gradient(135deg,
+            #2563EB,
+            #38BDF8);
+
+    transition: .3s;
+}
+
+.plano-btn:hover {
+
+    transform:
+        translateY(-2px);
+}
+
+/* ================================= */
+/* MODAL */
+/* ================================= */
+
+.modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, .75);
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 999;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal {
+
+    width: 500px;
+
+    max-width: 90%;
+
+    background: #0B1120;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+    text-align: center;
+}
+
+.modal h2 {
+
+    margin-bottom: 15px;
+}
+
+.modal p {
+
+    color: #94A3B8;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.modal-actions {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+}
+
+.modal-actions button,
+#fecharSucesso {
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 12px 22px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+#confirmarPlano,
+#fecharSucesso {
+
+    color: white;
+
+    background:
+        linear-gradient(135deg,
+            #2563EB,
+            #38BDF8);
+}
+
+#cancelarPlano {
+
+    background: #1E293B;
+
+    color: white;
+}

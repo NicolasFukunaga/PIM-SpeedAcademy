@@ -1,0 +1,163 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root {
+    --color-primary: #4facfe;
+    --color-secondary: #00c6fb;
+
+    --color-background: #050816;
+    --color-surface: rgba(15, 15, 35, 0.85);
+
+    --color-text: #ffffff;
+    --color-text-secondary: #b8c7d9;
+
+    --color-border: rgba(79, 172, 254, 0.18);
+
+    --shadow-primary:
+        0 0 25px rgba(79, 172, 254, 0.15);
+
+    --transition-default: 0.35s ease;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(79, 172, 254, 0.12),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at bottom right,
+            rgba(0, 198, 251, 0.08),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #020202 0%,
+            #050816 35%,
+            #090024 65%,
+            #000000 100%
+        );
+
+    color: var(--color-text);
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+}
+
+/* =========================
+   GLOBAL CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+
+    margin: 0 auto;
+
+    padding: 0 8%;
+}
+
+/* =========================
+   GLOBAL BUTTON
+========================= */
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 30px;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--color-primary),
+            var(--color-secondary)
+        );
+
+    color: #000;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: var(--transition-default);
+
+    box-shadow: var(--shadow-primary);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+
+    filter: brightness(1.05);
+}
+
+/* =========================
+   GLOBAL TITLES
+========================= */
+
+.section-title {
+    font-size: 2.8rem;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: var(--color-text-secondary);
+
+    line-height: 1.7;
+
+    max-width: 700px;
+}
+
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+    background:
+        linear-gradient(
+            180deg,
+            var(--color-primary),
+            var(--color-secondary)
+        );
+
+    border-radius: 999px;
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Treinos | SpeedAcademy</title>
+
+    <link rel="stylesheet" href="../../css/global.css">
+
+    <link rel="stylesheet" href="../../css/dashboard/treinos.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>SpeedAcademy</h2>
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="./dashboard.html" class="menu-item">
+                    Dashboard
+                </a>
+
+                <a href="./treinos.html" class="menu-item active">
+                    Treinos
+                </a>
+
+                <a href="./agendamentos.html" class="menu-item">
+                    Agendamentos
+                </a>
+
+                <a href="./modalidades.html" class="menu-item">
+                    Modalidades
+                </a>
+
+                <a href="./planos.html" class="menu-item">
+                    Planos
+                </a>
+
+                <a href="./speedStore.html" class="menu-item">
+                    SpeedStore
+                </a>
+
+                <a href="./pedidos.html" class="menu-item">
+                    Pedidos
+                </a>
+
+                <a href="./perfil.html" class="menu-item">
+                    Perfil
+                </a>
+
+                <a href="./configuracoes.html" class="menu-item">
+                    Configurações
+                </a>
+
+            </nav>
+
+            <button class="logout-button">
+                Sair
+            </button>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+
+        <main class="dashboard-content">
+
+            <header class="topbar">
+
+                <input type="text" placeholder="Buscar treino..." class="search-input">
+
+                <div class="topbar-user">
+                    <span>Usuário</span>
+                </div>
+
+            </header>
+
+            <section class="page-header">
+
+                <h1>Treinos</h1>
+
+                <p>
+                    Escolha uma modalidade e agende sua próxima aula.
+                </p>
+
+            </section>
+
+            <section class="treinos-grid">
+
+                <!-- MUSCULAÇÃO -->
+
+                <div class="treino-card">
+
+                    <img src="../../assets/musculacao.png" alt="Musculação">
+
+                    <h3>Musculação</h3>
+
+                    <p>
+                        Ganho de força, hipertrofia e
+                        condicionamento físico.
+                    </p>
+
+                    <span>
+                        Segunda a Sábado
+                    </span>
+
+                    <a href="./agendamentos.html?modalidade=Musculacao" class="agendar-btn">
+
+                        Agendar Aula
+
+                    </a>
+
+                </div>
+
+                <!-- NATAÇÃO -->
+
+                <div class="treino-card">
+
+                    <img src="../../assets/natacao.png" alt="Natação">
+
+                    <h3>Natação</h3>
+
+                    <p>
+                        Aulas para iniciantes,
+                        intermediários e avançados.
+                    </p>
+
+                    <span>
+                        Terça e Quinta
+                    </span>
+
+                    <a href="./agendamentos.html?modalidade=Natacao" class="agendar-btn">
+
+                        Agendar Aula
+
+                    </a>
+
+                </div>
+
+                <!-- FUNCIONAL -->
+
+                <div class="treino-card">
+
+                    <img src="../../assets/funcional.png" alt="Funcional">
+
+                    <h3>Funcional</h3>
+
+                    <p>
+                        Treinos dinâmicos focados em
+                        resistência e mobilidade.
+                    </p>
+
+                    <span>
+                        Segunda e Quarta
+                    </span>
+
+                    <a href="./agendamentos.html?modalidade=Funcional" class="agendar-btn">
+
+                        Agendar Aula
+
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/dashboard/treinos.js"></script>
+
+</body>
+
+</html>
