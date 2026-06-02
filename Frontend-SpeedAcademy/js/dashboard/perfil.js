@@ -36,6 +36,28 @@ if (campoId) {
         usuarioLogado.cliente.idCliente;
 }
 
+/* ========================= */
+/* TOPBAR */
+/* ========================= */
+
+const nomeUsuarioTopbar =
+    document.getElementById(
+        "nomeUsuarioTopbar"
+    );
+
+if (
+    nomeUsuarioTopbar &&
+    usuarioLogado?.cliente?.nome
+) {
+
+    nomeUsuarioTopbar.textContent =
+        usuarioLogado.cliente.nome;
+}
+
+/* ========================= */
+/* LOGOUT */
+/* ========================= */
+
 const logoutButton =
     document.getElementById(
         "logoutButton"

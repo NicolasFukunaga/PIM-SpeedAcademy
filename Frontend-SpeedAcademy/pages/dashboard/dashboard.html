@@ -9,6 +9,9 @@
 
     <title>Dashboard | SpeedAcademy</title>
 
+    <link rel="icon" type="image/png" href="../../assets/faviconSpeedAcademy.png">
+
+
     <link rel="stylesheet" href="../../css/global.css">
 
     <link rel="stylesheet" href="../../css/dashboard/dashboard.css">
@@ -24,9 +27,7 @@
         <aside class="sidebar">
 
             <div class="sidebar-logo">
-
-                <h2>SpeedAcademy</h2>
-
+                <img src="../../assets/speed_logo.png" alt="Logo SpeedAcademy">
             </div>
 
             <nav class="sidebar-menu">
@@ -85,11 +86,13 @@
 
                 <input type="text" placeholder="Buscar algo..." class="search-input">
 
-                <div class="topbar-user">
+                <a href="./perfil.html" class="topbar-user">
 
-                    <span>Usuário</span>
+                    <span id="nomeUsuarioTopbar">
+                        Usuário
+                    </span>
 
-                </div>
+                </a>
 
             </header>
 
@@ -118,7 +121,7 @@
 
                 <div class="hero-image">
 
-                    <img src="../../assets/funcional.png" alt="Hero">
+                    <img src="../../assets/funcional1.jpg" alt="Hero">
 
                 </div>
 
@@ -179,9 +182,13 @@
 
                     <h3>Próxima aula</h3>
 
-                    <h2>Treino Funcional</h2>
+                    <h2 id="proximaAulaTitulo">
+                        Nenhuma aula agendada
+                    </h2>
 
-                    <p>Hoje às 19:00</p>
+                    <p id="proximaAulaTexto">
+                        Agende sua primeira aula
+                    </p>
 
                 </div>
 
@@ -191,11 +198,14 @@
 
                     <div class="progress-bar">
 
-                        <div class="progress-fill"></div>
+                        <div id="barraProgresso" class="progress-fill">
+                        </div>
 
                     </div>
 
-                    <p>80% da meta concluída</p>
+                    <p id="textoProgresso">
+                        0% da meta concluída
+                    </p>
 
                 </div>
 
@@ -203,9 +213,13 @@
 
                     <h3>Matrícula</h3>
 
-                    <h2>Plano Premium</h2>
+                    <h2 id="planoAtual">
+                        Nenhum plano contratado
+                    </h2>
 
-                    <p>Ativa</p>
+                    <p id="planoDescricao">
+                        Escolha um plano para começar
+                    </p>
 
                 </div>
 
@@ -243,6 +257,21 @@
     </div>
 
     <script src="../../js/dashboard/dashboard.js"></script>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    </script>
 
 </body>
 

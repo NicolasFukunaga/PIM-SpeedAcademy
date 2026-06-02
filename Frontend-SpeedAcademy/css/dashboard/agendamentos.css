@@ -22,13 +22,25 @@ body {
 .sidebar {
     width: 280px;
     background: #060B1F;
-    border-right: 1px solid rgba(255,255,255,.05);
+    border-right: 1px solid rgba(255, 255, 255, .05);
 
     padding: 30px 20px;
 
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+.sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 30px;
+}
+
+.sidebar-logo img {
+    width: 160px;
+    height: auto;
 }
 
 .sidebar-logo h2 {
@@ -53,15 +65,13 @@ body {
 }
 
 .menu-item:hover {
-    background: rgba(59,130,246,.15);
+    background: rgba(59, 130, 246, .15);
 }
 
 .menu-item.active {
-    background: linear-gradient(
-        135deg,
-        #2563EB,
-        #38BDF8
-    );
+    background: linear-gradient(135deg,
+            #2563EB,
+            #38BDF8);
 
     color: white;
 }
@@ -99,7 +109,7 @@ body {
 
     border-radius: 14px;
 
-    border: 1px solid rgba(255,255,255,.08);
+    border: 1px solid rgba(255, 255, 255, .08);
 
     background: #0B1120;
 
@@ -109,11 +119,36 @@ body {
 }
 
 .topbar-user {
+
     background: #0B1120;
 
     padding: 14px 20px;
 
     border-radius: 14px;
+
+    text-decoration: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.topbar-user:hover {
+
+    transform: translateY(-2px);
+
+    background: rgba(56,
+            189,
+            248,
+            .08);
 }
 
 /* HEADER */
@@ -137,7 +172,7 @@ body {
 .agendamento-form {
     background: #0B1120;
 
-    border: 1px solid rgba(255,255,255,.05);
+    border: 1px solid rgba(255, 255, 255, .05);
 
     border-radius: 22px;
 
@@ -169,7 +204,7 @@ body {
 
     color: white;
 
-    border: 1px solid rgba(255,255,255,.08);
+    border: 1px solid rgba(255, 255, 255, .08);
 
     border-radius: 14px;
 
@@ -193,11 +228,9 @@ body {
 
     cursor: pointer;
 
-    background: linear-gradient(
-        135deg,
-        #2563EB,
-        #38BDF8
-    );
+    background: linear-gradient(135deg,
+            #2563EB,
+            #38BDF8);
 }
 
 /* LISTA */
@@ -209,7 +242,7 @@ body {
 .agendamento-card {
     background: #0B1120;
 
-    border: 1px solid rgba(255,255,255,.05);
+    border: 1px solid rgba(255, 255, 255, .05);
 
     border-radius: 18px;
 
@@ -226,4 +259,81 @@ body {
 
 .agendamento-card p {
     color: #CBD5E1;
-}   
+}
+
+/* MODAL */
+
+.modal-overlay {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-content {
+
+    background: #0B1120;
+
+    border: 1px solid rgba(255, 255, 255, .05);
+
+    border-radius: 24px;
+
+    padding: 35px;
+
+    width: 90%;
+    max-width: 500px;
+
+    text-align: center;
+}
+
+.success-icon {
+
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(34, 197, 94, .15);
+
+    color: #22C55E;
+
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.modal-content h2 {
+
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+
+    color: #CBD5E1;
+
+    margin-bottom: 25px;
+
+    line-height: 1.6;
+}

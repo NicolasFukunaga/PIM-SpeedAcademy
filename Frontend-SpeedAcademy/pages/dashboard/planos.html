@@ -9,6 +9,9 @@
 
     <title>Planos | SpeedAcademy</title>
 
+    <link rel="icon" type="image/png" href="../../assets/faviconSpeedAcademy.png">
+
+
     <link rel="stylesheet" href="../../css/global.css">
 
     <link rel="stylesheet" href="../../css/dashboard/planos.css">
@@ -24,7 +27,7 @@
         <aside class="sidebar">
 
             <div class="sidebar-logo">
-                <h2>SpeedAcademy</h2>
+                <img src="../../assets/speed_logo.png" alt="Logo SpeedAcademy">
             </div>
 
             <nav class="sidebar-menu">
@@ -83,168 +86,171 @@
 
                 <input type="text" placeholder="Buscar plano..." class="search-input">
 
-                <div class="topbar-user">
-                    <span>Usuário</span>
-                </div>
+                <a href="./perfil.html" class="topbar-user">
 
-            </header>
-
-            <!-- HEADER -->
-
-            <section class="page-header">
-
-                <h1>Planos</h1>
-
-                <p>
-                    Escolha o plano que melhor acompanha seus objetivos
-                    e sua evolução dentro da SpeedAcademy.
-                </p>
-
-            </section>
-
-            <!-- PLANO ATUAL -->
-
-            <section class="plano-atual">
-
-                <h2>Seu Plano Atual</h2>
-
-                <div class="plano-atual-card">
-
-                    <h3 id="planoAtualTitulo">
-                        Plano Premium
-                    </h3>
-                    <p>
-                        Você possui acesso completo às modalidades,
-                        recursos exclusivos da plataforma e benefícios
-                        avançados para acompanhamento da sua evolução.
-                    </p>
-
-                </div>
-
-            </section>
-
-            <!-- LISTA DE PLANOS -->
-
-            <section class="planos-lista">
-
-                <!-- BASIC -->
-
-                <div class="plano-card">
-
-                    <h2>Plano Basic</h2>
-
-                    <span class="preco">
-                        R$ 79,90 / mês
+                    <span id="nomeUsuarioTopbar">
+                        Usuário
                     </span>
 
-                    <p>
-                        Ideal para quem está iniciando sua jornada
-                        fitness e deseja acesso às principais
-                        modalidades da academia com excelente
-                        custo-benefício.
-                    </p>
+                </a>
+                </header>
 
-                    <ul>
+                <!-- HEADER -->
 
-                        <li>Acesso às modalidades básicas</li>
+                <section class="page-header">
 
-                        <li>Agendamento de aulas</li>
-
-                        <li>Acompanhamento de frequência</li>
-
-                        <li>Histórico de treinos</li>
-
-                        <li>Suporte padrão</li>
-
-                    </ul>
-
-                    <button class="plano-btn" data-plano="Basic">
-
-                        Selecionar Plano
-
-                    </button>
-
-                </div>
-
-                <!-- PLUS -->
-
-                <div class="plano-card">
-
-                    <h2>Plano Plus</h2>
-
-                    <span class="preco">
-                        R$ 119,90 / mês
-                    </span>
+                    <h1>Planos</h1>
 
                     <p>
-                        Desenvolvido para alunos que já possuem uma
-                        rotina consistente e desejam acompanhar seus
-                        resultados com mais profundidade e prioridade
-                        nos recursos da plataforma.
+                        Escolha o plano que melhor acompanha seus objetivos
+                        e sua evolução dentro da SpeedAcademy.
                     </p>
 
-                    <ul>
+                </section>
 
-                        <li>Tudo do Plano Basic</li>
+                <!-- PLANO ATUAL -->
 
-                        <li>Prioridade em agendamentos</li>
+                <section class="plano-atual">
 
-                        <li>Relatórios de desempenho</li>
+                    <h2>Seu Plano Atual</h2>
 
-                        <li>Histórico avançado</li>
+                    <div class="plano-atual-card">
 
-                        <li>Benefícios exclusivos em eventos</li>
+                        <h3 id="planoAtualTitulo">
+                            Plano Premium
+                        </h3>
+                        <p>
+                            Você possui acesso completo às modalidades,
+                            recursos exclusivos da plataforma e benefícios
+                            avançados para acompanhamento da sua evolução.
+                        </p>
 
-                    </ul>
+                    </div>
 
-                    <button class="plano-btn" data-plano="Plus">
+                </section>
 
-                        Selecionar Plano
+                <!-- LISTA DE PLANOS -->
 
-                    </button>
+                <section class="planos-lista">
 
-                </div>
+                    <!-- BASIC -->
 
-                <!-- PREMIUM -->
+                    <div class="plano-card">
 
-                <div class="plano-card destaque">
+                        <h2>Plano Basic</h2>
 
-                    <h2>Plano Premium</h2>
+                        <span class="preco">
+                            R$ 79,90 / mês
+                        </span>
 
-                    <span class="preco">
-                        R$ 169,90 / mês
-                    </span>
+                        <p>
+                            Ideal para quem está iniciando sua jornada
+                            fitness e deseja acesso às principais
+                            modalidades da academia com excelente
+                            custo-benefício.
+                        </p>
 
-                    <p>
-                        A experiência mais completa da SpeedAcademy.
-                        Voltado para alunos que buscam máximo
-                        acompanhamento, flexibilidade e acesso aos
-                        recursos mais avançados da plataforma.
-                    </p>
+                        <ul>
 
-                    <ul>
+                            <li>Acesso às modalidades básicas</li>
 
-                        <li>Tudo do Plano Plus</li>
+                            <li>Agendamento de aulas</li>
 
-                        <li>Acompanhamento personalizado</li>
+                            <li>Acompanhamento de frequência</li>
 
-                        <li>Prioridade máxima em recursos</li>
+                            <li>Histórico de treinos</li>
 
-                        <li>Eventos exclusivos</li>
+                            <li>Suporte padrão</li>
 
-                        <li>Benefícios Premium</li>
+                        </ul>
 
-                    </ul>
+                        <button class="plano-btn" data-plano="Basic">
 
-                    <button class="plano-btn" data-plano="Premium">
+                            Selecionar Plano
 
-                        Selecionar Plano
+                        </button>
 
-                    </button>
+                    </div>
 
-                </div>
+                    <!-- PLUS -->
 
-            </section>
+                    <div class="plano-card">
+
+                        <h2>Plano Plus</h2>
+
+                        <span class="preco">
+                            R$ 119,90 / mês
+                        </span>
+
+                        <p>
+                            Desenvolvido para alunos que já possuem uma
+                            rotina consistente e desejam acompanhar seus
+                            resultados com mais profundidade e prioridade
+                            nos recursos da plataforma.
+                        </p>
+
+                        <ul>
+
+                            <li>Tudo do Plano Basic</li>
+
+                            <li>Prioridade em agendamentos</li>
+
+                            <li>Relatórios de desempenho</li>
+
+                            <li>Histórico avançado</li>
+
+                            <li>Benefícios exclusivos em eventos</li>
+
+                        </ul>
+
+                        <button class="plano-btn" data-plano="Plus">
+
+                            Selecionar Plano
+
+                        </button>
+
+                    </div>
+
+                    <!-- PREMIUM -->
+
+                    <div class="plano-card destaque">
+
+                        <h2>Plano Premium</h2>
+
+                        <span class="preco">
+                            R$ 169,90 / mês
+                        </span>
+
+                        <p>
+                            A experiência mais completa da SpeedAcademy.
+                            Voltado para alunos que buscam máximo
+                            acompanhamento, flexibilidade e acesso aos
+                            recursos mais avançados da plataforma.
+                        </p>
+
+                        <ul>
+
+                            <li>Tudo do Plano Plus</li>
+
+                            <li>Acompanhamento personalizado</li>
+
+                            <li>Prioridade máxima em recursos</li>
+
+                            <li>Eventos exclusivos</li>
+
+                            <li>Benefícios Premium</li>
+
+                        </ul>
+
+                        <button class="plano-btn" data-plano="Premium">
+
+                            Selecionar Plano
+
+                        </button>
+
+                    </div>
+
+                </section>
 
         </main>
 
@@ -310,6 +316,21 @@
     </div>
 
     <script src="../../js/dashboard/planos.js"></script>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    </script>
 
 </body>
 

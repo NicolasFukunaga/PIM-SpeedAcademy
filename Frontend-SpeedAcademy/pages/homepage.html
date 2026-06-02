@@ -8,10 +8,16 @@
 
     <title>SpeedAcademy</title>
 
+    <link rel="icon" type="image/png" href="../assets/faviconSpeedAcademy.png">
+
     <link rel="stylesheet" href="../css/global.css">
 
     <link rel="stylesheet" href="../css/homepage.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
 </head>
+
 
 <body>
 
@@ -24,14 +30,12 @@
         <div class="container header-container">
 
             <div class="logo">
-                SpeedAcademy
+                <img src="../assets/speed_logo.png" alt="Logo SpeedAcademy">
             </div>
 
             <nav class="navbar">
 
-                <a href="#sobre">
-                    Sobre
-                </a>
+    
 
                 <a href="#modalidades">
                     Modalidades
@@ -98,11 +102,11 @@
 
                 <div class="hero-buttons">
 
-                    <a href="#" class="btn-primary">
+                    <a href="cadastro.html" class="btn-primary">
                         Começar agora
                     </a>
 
-                    <a href="#" class="btn-secondary">
+                    <a href="#planos" class="btn-secondary">
                         Conhecer planos
                     </a>
 
@@ -113,7 +117,7 @@
             <div class="hero-visual">
 
                 <div class="hero-image">
-                    <img src="../assets/hero.png" alt="Treino premium">
+                    <img src="../assets/musculacao1.jpg" alt="Treino premium">
                 </div>
 
                 <div class="hero-stats">
@@ -172,7 +176,7 @@
                 <div class="modalidade-image">
 
                     <!-- IMAGEM FUTURA -->
-                    <img src="../assets/natacao.jpg" alt="Natação">
+                    <img src="../assets/natacao1.jpg" alt="Natação">
 
                 </div>
 
@@ -207,7 +211,7 @@
                 <div class="modalidade-image">
 
                     <!-- IMAGEM FUTURA -->
-                    <img src="../assets/funcional.jpg" alt="Funcional">
+                    <img src="../assets/funcional1.jpg" alt="Funcional">
 
                 </div>
 
@@ -242,7 +246,7 @@
                 <div class="modalidade-image">
 
                     <!-- IMAGEM FUTURA -->
-                    <img src="../assets/musculacao.jpg" alt="Musculação">
+                    <img src="../assets/musculacao2.jpg" alt="Musculação">
 
                 </div>
 
@@ -304,7 +308,7 @@
                 </span>
 
                 <div class="beneficio-icon">
-                    ⚡
+                    <i class="fas fa-dumbbell"></i>
                 </div>
 
                 <h3>
@@ -326,7 +330,7 @@
                 </span>
 
                 <div class="beneficio-icon">
-                    🧠
+                    <i class="fas fa-user-tie"></i>
                 </div>
 
                 <h3>
@@ -348,7 +352,7 @@
                 </span>
 
                 <div class="beneficio-icon">
-                    🚀
+                    <i class="fas fa-chart-line"></i>
                 </div>
 
                 <h3>
@@ -505,7 +509,7 @@
                 premium da SpeedAcademy.
             </p>
 
-            <a href="#" class="btn-primary">
+            <a href="cadastro.html" class="btn-primary">
                 Criar minha conta
             </a>
 
@@ -605,6 +609,22 @@
 
     </footer>
     <script src="../js/homepage.js"></script>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    </script>
+
 </body>
 
 </html>

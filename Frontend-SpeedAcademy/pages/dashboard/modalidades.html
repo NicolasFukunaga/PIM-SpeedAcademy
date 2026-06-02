@@ -9,6 +9,9 @@
 
     <title>Modalidades | SpeedAcademy</title>
 
+    <link rel="icon" type="image/png" href="../../assets/faviconSpeedAcademy.png">
+
+
     <link rel="stylesheet" href="../../css/global.css">
 
     <link rel="stylesheet" href="../../css/dashboard/modalidades.css">
@@ -24,7 +27,7 @@
         <aside class="sidebar">
 
             <div class="sidebar-logo">
-                <h2>SpeedAcademy</h2>
+                <img src="../../assets/speed_logo.png" alt="Logo SpeedAcademy">
             </div>
 
             <nav class="sidebar-menu">
@@ -83,9 +86,13 @@
 
                 <input type="text" placeholder="Buscar modalidade..." class="search-input">
 
-                <div class="topbar-user">
-                    <span>Usuário</span>
-                </div>
+                <a href="./perfil.html" class="topbar-user">
+
+                    <span id="nomeUsuarioTopbar">
+                        Usuário
+                    </span>
+
+                </a>
 
             </header>
 
@@ -105,7 +112,7 @@
 
             <section class="modalidade-detalhe">
 
-                <img src="../../assets/musculacao.png" alt="Musculação">
+                <img src="../../assets/musculacao2.jpg" alt="Musculação">
 
                 <div class="modalidade-info">
 
@@ -142,9 +149,9 @@
                         60 minutos
                     </p>
 
-                    <button class="agendar-btn">
+                    <a href="./agendamentos.html?modalidade=Musculacao" class="agendar-btn">
                         Agendar Aula
-                    </button>
+                    </a>
 
                 </div>
 
@@ -154,7 +161,7 @@
 
             <section class="modalidade-detalhe">
 
-                <img src="../../assets/natacao.png" alt="Natação">
+                <img src="../../assets/natacao2.jpg" alt="Natação">
 
                 <div class="modalidade-info">
 
@@ -191,9 +198,9 @@
                         50 minutos
                     </p>
 
-                    <button class="agendar-btn">
+                    <a href="./agendamentos.html?modalidade=Natacao" class="agendar-btn">
                         Agendar Aula
-                    </button>
+                    </a>
 
                 </div>
 
@@ -203,7 +210,7 @@
 
             <section class="modalidade-detalhe">
 
-                <img src="../../assets/funcional.png" alt="Funcional">
+                <img src="../../assets/funcional2.jpg" alt="Funcional">
 
                 <div class="modalidade-info">
 
@@ -240,9 +247,9 @@
                         45 minutos
                     </p>
 
-                    <button class="agendar-btn">
+                    <a href="./agendamentos.html?modalidade=Funcional" class="agendar-btn">
                         Agendar Aula
-                    </button>
+                    </a>
 
                 </div>
 
@@ -253,6 +260,21 @@
     </div>
 
     <script src="../../js/dashboard/modalidades.js"></script>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    </script>
 
 </body>
 

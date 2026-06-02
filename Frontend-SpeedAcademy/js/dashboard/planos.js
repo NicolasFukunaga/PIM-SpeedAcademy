@@ -39,12 +39,38 @@ const planoAtualTitulo =
 let planoSelecionado = "";
 
 /* ========================= */
+/* USUÁRIO LOGADO */
+/* ========================= */
+
+const usuarioLogado =
+    JSON.parse(
+        localStorage.getItem(
+            "usuarioLogado"
+        )
+    );
+
+const idCliente =
+    usuarioLogado?.cliente?.idCliente;
+
+/* ========================= */
+/* USUÁRIO DEMO */
+/* ========================= */
+
+if (idCliente === 19) {
+
+    localStorage.setItem(
+        `planoAtual_${idCliente}`,
+        "Premium"
+    );
+}
+
+/* ========================= */
 /* CARREGAR PLANO SALVO */
 /* ========================= */
 
 const planoSalvo =
     localStorage.getItem(
-        "planoAtual"
+        `planoAtual_${idCliente}`
     );
 
 if (
@@ -54,6 +80,43 @@ if (
 
     planoAtualTitulo.textContent =
         `Plano ${planoSalvo}`;
+}
+
+/* ========================= */
+/* AJUSTE VISUAL DEMO */
+/* ========================= */
+
+if (
+    idCliente === 19 &&
+    planoAtualTitulo
+) {
+
+    planoAtualTitulo.textContent =
+        "Plano Premium";
+
+    botoesPlano.forEach(
+        (botao) => {
+
+            if (
+                botao.dataset.plano ===
+                "Premium"
+            ) {
+
+                botao.textContent =
+                    "Plano Atual";
+
+                botao.disabled =
+                    true;
+
+                botao.style.opacity =
+                    "0.6";
+
+                botao.style.cursor =
+                    "default";
+            }
+
+        }
+    );
 }
 
 /* ========================= */
@@ -108,7 +171,7 @@ confirmarPlano.addEventListener(
         }
 
         localStorage.setItem(
-            "planoAtual",
+            `planoAtual_${idCliente}`,
             planoSelecionado
         );
 
@@ -135,6 +198,27 @@ fecharSucesso.addEventListener(
         );
     }
 );
+
+/* ========================= */
+/* TOPBAR */
+/* ========================= */
+
+const nomeUsuario =
+    usuarioLogado?.cliente?.nome;
+
+const nomeUsuarioTopbar =
+    document.getElementById(
+        "nomeUsuarioTopbar"
+    );
+
+if (
+    nomeUsuarioTopbar &&
+    nomeUsuario
+) {
+
+    nomeUsuarioTopbar.textContent =
+        nomeUsuario;
+}
 
 /* ========================= */
 /* LOGOUT */

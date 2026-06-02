@@ -1,0 +1,11 @@
+.sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 30px;
+}
+
+.sidebar-logo img {
+    width: 160px;
+    height: auto;
+}

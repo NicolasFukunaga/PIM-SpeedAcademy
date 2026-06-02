@@ -9,6 +9,9 @@
 
     <title>Treinos | SpeedAcademy</title>
 
+    <link rel="icon" type="image/png" href="../../assets/faviconSpeedAcademy.png">
+
+
     <link rel="stylesheet" href="../../css/global.css">
 
     <link rel="stylesheet" href="../../css/dashboard/treinos.css">
@@ -24,7 +27,7 @@
         <aside class="sidebar">
 
             <div class="sidebar-logo">
-                <h2>SpeedAcademy</h2>
+                <img src="../../assets/speed_logo.png" alt="Logo SpeedAcademy">
             </div>
 
             <nav class="sidebar-menu">
@@ -81,9 +84,13 @@
 
                 <input type="text" placeholder="Buscar treino..." class="search-input">
 
-                <div class="topbar-user">
-                    <span>Usuário</span>
-                </div>
+                <a href="./perfil.html" class="topbar-user">
+
+                    <span id="nomeUsuarioTopbar">
+                        Usuário
+                    </span>
+
+                </a>
 
             </header>
 
@@ -103,7 +110,7 @@
 
                 <div class="treino-card">
 
-                    <img src="../../assets/musculacao.png" alt="Musculação">
+                    <img src="../../assets/musculacao1.jpg" alt="Musculação">
 
                     <h3>Musculação</h3>
 
@@ -128,7 +135,7 @@
 
                 <div class="treino-card">
 
-                    <img src="../../assets/natacao.png" alt="Natação">
+                    <img src="../../assets/natacao1.jpg" alt="Natação">
 
                     <h3>Natação</h3>
 
@@ -153,7 +160,7 @@
 
                 <div class="treino-card">
 
-                    <img src="../../assets/funcional.png" alt="Funcional">
+                    <img src="../../assets/funcional2.jpg" alt="Funcional">
 
                     <h3>Funcional</h3>
 
@@ -181,6 +188,21 @@
     </div>
 
     <script src="../../js/dashboard/treinos.js"></script>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    </script>
 
 </body>
 

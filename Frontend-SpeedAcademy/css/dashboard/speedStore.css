@@ -49,6 +49,18 @@ body {
     justify-content: space-between;
 }
 
+.sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 30px;
+}
+
+.sidebar-logo img {
+    width: 160px;
+    height: auto;
+}
+
 .sidebar-logo h2 {
     font-size: 28px;
 }
@@ -155,6 +167,30 @@ body {
     padding: 14px 20px;
 
     border-radius: 14px;
+
+    text-decoration: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.topbar-user:hover {
+
+    transform: translateY(-2px);
+
+    background: rgba(56,
+            189,
+            248,
+            .08);
 }
 
 /* ================================= */

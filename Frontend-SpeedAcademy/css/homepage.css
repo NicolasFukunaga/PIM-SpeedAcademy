@@ -29,13 +29,18 @@
 }
 
 .logo {
-    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
 
-    font-weight: bold;
-
-    letter-spacing: 1px;
-
-    color: var(--color-text);
+.logo img {
+    height: 90px;
+    width: auto;
+    object-fit: contain;
+    display: block;
 }
 
 .navbar {
@@ -296,13 +301,13 @@
 .modalidades {
     position: relative;
 
-    padding: 140px 0;
+    padding: 90px 0;
 
     overflow: hidden;
 }
 
 .section-header {
-    margin-bottom: 80px;
+    margin-bottom: 50px;
 }
 
 .section-tag {
@@ -340,7 +345,7 @@
 
     gap: 60px;
 
-    margin-bottom: 120px;
+    margin-bottom: 70px;
 
     padding: 35px;
 
@@ -404,7 +409,7 @@
     object-fit: cover;
 
     filter:
-        grayscale(100%) brightness(0.45);
+        grayscale(100%) brightness(0.95);
 
     transform: scale(1.05);
 
@@ -415,7 +420,7 @@
     transform: scale(1.1);
 
     filter:
-        grayscale(20%) brightness(0.55);
+        grayscale(20%) brightness(1);
 }
 
 /* ========================================
@@ -432,7 +437,7 @@
     background:
         linear-gradient(135deg,
             rgba(79, 172, 254, 0.22),
-            rgba(0, 0, 0, 0.65));
+            rgba(0, 0, 0, 0.10));
 
     z-index: 1;
 }
@@ -505,7 +510,7 @@
 /* BENEFÍCIOS */
 
 .beneficios {
-    padding: 140px 12%;
+    padding: 90px 12%;
     position: relative;
 }
 
@@ -586,7 +591,9 @@
 }
 
 .beneficio-icon {
-    font-size: 1.5rem;
+    font-size: 2.5rem;
+
+    color: var(--color-primary);
 
     margin-bottom: 20px;
 }
@@ -606,7 +613,7 @@
 /* PLANOS */
 
 .planos {
-    padding: 140px 12%;
+    padding: 90px 12%;
 
     position: relative;
 }
@@ -752,7 +759,7 @@
 /* CTA FINAL */
 
 .cta-final {
-    padding: 180px 12%;
+    padding: 100px 12%;
 
     position: relative;
 

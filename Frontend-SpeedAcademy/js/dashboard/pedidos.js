@@ -16,6 +16,9 @@ function carregarPedidos() {
             )
         );
 
+    const idCliente =
+        usuarioLogado.cliente.idCliente;
+
     const todosPedidos =
         JSON.parse(
             localStorage.getItem(
@@ -23,12 +26,65 @@ function carregarPedidos() {
             )
         ) || [];
 
-    const pedidos =
+    let pedidos =
         todosPedidos.filter(
             pedido =>
                 pedido.usuarioEmail ===
                 usuarioLogado.cliente.email
         );
+
+    if (idCliente === 19) {
+
+        pedidos = [
+
+            {
+                id: 1001,
+                data: "28/05/2026",
+                total: 129.90,
+                status: "Entregue",
+
+                itens: [
+                    {
+                        produto:
+                            "Whey Protein",
+                        quantidade: 1
+                    }
+                ]
+            },
+
+            {
+                id: 1002,
+                data: "30/05/2026",
+                total: 79.90,
+                status: "Enviado",
+
+                itens: [
+                    {
+                        produto:
+                            "Camiseta SpeedAcademy",
+                        quantidade: 1
+                    }
+                ]
+            },
+
+            {
+                id: 1003,
+                data: "01/06/2026",
+                total: 39.90,
+                status: "Processando",
+
+                itens: [
+                    {
+                        produto:
+                            "Coqueteleira",
+                        quantidade: 1
+                    }
+                ]
+            }
+
+        ];
+
+    }
 
     pedidosContainer.innerHTML = "";
 
@@ -362,4 +418,28 @@ if (logoutButton) {
         }
     );
 
+}
+
+const usuarioLogado =
+    JSON.parse(
+        localStorage.getItem(
+            "usuarioLogado"
+        )
+    );
+
+const nomeUsuario =
+    usuarioLogado?.cliente?.nome;
+
+const nomeUsuarioTopbar =
+    document.getElementById(
+        "nomeUsuarioTopbar"
+    );
+
+if (
+    nomeUsuarioTopbar &&
+    nomeUsuario
+) {
+
+    nomeUsuarioTopbar.textContent =
+        nomeUsuario;
 }

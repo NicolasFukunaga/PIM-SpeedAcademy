@@ -9,6 +9,9 @@
 
     <title>Dashboard | SpeedAcademy</title>
 
+    <link rel="icon" type="image/png" href="../../assets/faviconSpeedAcademy.png">
+
+
     <link rel="stylesheet" href="../../css/global.css">
 
     <link rel="stylesheet" href="../../css/dashboard/pedidos.css">
@@ -24,9 +27,7 @@
         <aside class="sidebar">
 
             <div class="sidebar-logo">
-
-                <h2>SpeedAcademy</h2>
-
+                <img src="../../assets/speed_logo.png" alt="Logo SpeedAcademy">
             </div>
 
             <nav class="sidebar-menu">
@@ -85,11 +86,13 @@
 
                 <input type="text" placeholder="Buscar pedido..." class="search-input">
 
-                <div class="topbar-user">
+                <a href="./perfil.html" class="topbar-user">
 
-                    <span>Usuário</span>
+                    <span id="nomeUsuarioTopbar">
+                        Usuário
+                    </span>
 
-                </div>
+                </a>
 
             </header>
 
@@ -222,6 +225,21 @@
     </div>
 
     <script src="../../js/dashboard/pedidos.js"></script>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    </script>
 
 </body>
 

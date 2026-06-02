@@ -35,6 +35,18 @@ body {
     font-size: 28px;
 }
 
+.sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 30px;
+}
+
+.sidebar-logo img {
+    width: 160px;
+    height: auto;
+}
+
 .sidebar-menu {
     display: flex;
     flex-direction: column;
@@ -107,11 +119,38 @@ body {
 }
 
 .topbar-user {
+
     background: #0B1120;
 
     padding: 14px 20px;
 
     border-radius: 14px;
+
+    text-decoration: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.topbar-user:hover {
+
+    transform: translateY(-2px);
+
+    background: rgba(
+        56,
+        189,
+        248,
+        .08
+    );
 }
 
 /* HEADER */
@@ -222,11 +261,9 @@ body {
 
     font-weight: 600;
 
-    background: linear-gradient(
-        135deg,
-        #2563EB,
-        #38BDF8
-    );
+    background: linear-gradient(135deg,
+            #2563EB,
+            #38BDF8);
 
     transition: .3s;
 }

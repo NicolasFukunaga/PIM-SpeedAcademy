@@ -38,6 +38,18 @@ body {
     justify-content: space-between;
 }
 
+.sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 30px;
+}
+
+.sidebar-logo img {
+    width: 160px;
+    height: auto;
+}
+
 .sidebar-logo h2 {
     font-size: 28px;
 }
@@ -120,11 +132,36 @@ body {
 }
 
 .topbar-user {
+
     background: #0B1120;
 
     padding: 14px 20px;
 
     border-radius: 14px;
+
+    text-decoration: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.topbar-user:hover {
+
+    transform: translateY(-2px);
+
+    background: rgba(56,
+            189,
+            248,
+            .08);
 }
 
 /* HEADER */
@@ -148,8 +185,6 @@ body {
 
     display: flex;
 
-    gap: 40px;
-
     background: #0B1120;
 
     border: 1px solid rgba(255, 255, 255, .05);
@@ -163,11 +198,15 @@ body {
 
 .modalidade-detalhe img {
 
-    width: 420px;
+    width: 35%;
 
-    height: 100%;
+    min-width: 350px;
 
     object-fit: cover;
+
+    display: block;
+
+    align-self: stretch;
 }
 
 .modalidade-info {
@@ -217,6 +256,14 @@ body {
 /* BOTÃO */
 
 .agendar-btn {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-decoration: none;
 
     margin-top: 20px;
 
